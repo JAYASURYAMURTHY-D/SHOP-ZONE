@@ -1,0 +1,6 @@
+{
+  "name": "ShopZone | Azure Cloud Store",
+  "description": "ShopZone – Secure Cloud Shopping e-commerce platform powered by Microsoft Azure App Service, Azure SQL Database, Azure Blob Storage, Azure Key Vault, and Application Insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
